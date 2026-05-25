@@ -1,0 +1,65 @@
+img{
+    
+    border-radius: 50%;
+}
+
+body{
+    background-color: #141414;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+button{
+    color: white;
+    background-color: #333333;
+    width: 300px;
+    height: 30px;
+    margin: 10px;
+    border-radius: 8px;
+    padding: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    color: white;
+}
+
+h1{
+    color: white;
+}
+
+h2{
+    color: yellow;
+}
+
+.socials{
+    margin-left: 40%;
+}
+
+#pic{
+    margin-left: 60px;
+}
+
+.attribution{
+    color: white;
+    margin-right: 70px;
+}
+
+.details{
+    margin-left: 20px;
+}
+
+.app{
+    align-content: normal;
+    padding-bottom: 25px;
+    padding-top: 10px;
+}
+
+button:hover{
+    color: #333333;
+    background-color: yellow;
+}
